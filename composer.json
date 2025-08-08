@@ -1,0 +1,21 @@
+{
+  "name": "mambosms/mambosms",
+  "description": "A PHP library for sending Mambo SMS",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Salym Mbise",
+      "email": "salymdev@gmail.com"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "MamboSMS\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=7.4"
+  },
+  "minimum-stability": "stable"
+}
