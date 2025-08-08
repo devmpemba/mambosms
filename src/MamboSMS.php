@@ -1,6 +1,6 @@
 <?php
 
-namespace MamboSMS;
+namespace SalymMbise\MamboSMS;
 
 class MamboSMS
 {
